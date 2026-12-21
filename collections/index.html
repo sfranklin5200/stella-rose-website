@@ -1,0 +1,381 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#130F15">
+<!-- Remove the next line once the placeholders are filled in, so search engines can list this page. -->
+<meta name="robots" content="noindex">
+<meta name="description" content="Explore the Stella Rose collection. Curated collections from Stella Rose.">
+<title>Collections | Stella Rose</title>
+<link rel="canonical" href="https://officialstellarose.com/collections/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Stella Rose">
+<meta property="og:title" content="Collections | Stella Rose">
+<meta property="og:description" content="Explore the Stella Rose collection.">
+<meta property="og:url" content="https://officialstellarose.com/collections/">
+<meta property="og:image" content="https://officialstellarose.com/stella-rose-portrait.jpg">
+<style>
+/* ===== Midnight Rose palette ===== */
+:root{
+  color-scheme:dark;
+  --night:#130F15;      /* near black */
+  --plum:#301C40;       /* deep plum */
+  --violet:#613C79;     /* rich purple */
+  --rose:#801E39;       /* burgundy rose */
+  --champagne:#E9DFE8;  /* soft champagne */
+  --muted:#c9bccb;
+  --line:rgba(233,223,232,.16);
+  --line-strong:rgba(233,223,232,.34);
+  --rose-line:rgba(160,52,86,.55);
+  --gold:#d9b779;       /* subtle accent, echoes the homepage gold */
+  --serif:Georgia,'Times New Roman',serif;
+  --sans:Inter,ui-sans-serif,system-ui,-apple-system,'Segoe UI',Arial,sans-serif;
+  --radius:22px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  margin:0;min-height:100vh;overflow-x:hidden;
+  font:16px/1.65 var(--sans);color:var(--champagne);
+  background:
+    radial-gradient(ellipse 90% 60% at 50% -10%,rgba(97,60,121,.55),transparent 70%),
+    radial-gradient(ellipse 60% 45% at 100% 35%,rgba(128,30,57,.22),transparent 70%),
+    radial-gradient(ellipse 60% 45% at 0% 75%,rgba(48,28,64,.7),transparent 70%),
+    var(--night);
+  background-attachment:fixed;
+}
+a{color:inherit}
+img{max-width:100%;height:auto;display:block}
+:focus-visible{outline:2px solid var(--champagne);outline-offset:3px;border-radius:6px}
+.skip{position:absolute;left:-999px;top:8px;background:var(--champagne);color:var(--night);padding:10px 14px;border-radius:8px;z-index:10}
+.skip:focus{left:8px}
+.wrap{width:min(100% - 32px,1120px);margin-inline:auto}
+
+/* ===== Header ===== */
+.site-header{position:sticky;top:0;z-index:5;background:rgba(19,15,21,.78);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.site-header .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:60px}
+.brand{font:400 22px/1 var(--serif);letter-spacing:-.02em;text-decoration:none;display:flex;align-items:center;gap:9px}
+.brand svg{width:20px;height:20px;color:var(--gold)}
+.site-nav{display:flex;gap:4px}
+.site-nav a{display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border-radius:999px;text-decoration:none;font-size:14px;letter-spacing:.04em;color:var(--muted);transition:color .2s,background .2s}
+.site-nav a:hover{color:var(--champagne);background:rgba(233,223,232,.06)}
+.site-nav a[aria-current="page"]{color:var(--champagne);background:rgba(128,30,57,.35);box-shadow:inset 0 0 0 1px var(--rose-line)}
+
+/* ===== Shared ===== */
+.eyebrow{font-size:12px;font-weight:600;letter-spacing:.28em;text-transform:uppercase;color:var(--muted);margin:0}
+h1,h2,h3{font-family:var(--serif);font-weight:400;letter-spacing:-.02em;margin:0}
+.ornament{display:flex;align-items:center;gap:14px;color:var(--gold);margin:18px auto;max-width:260px}
+.ornament:before,.ornament:after{content:"";flex:1;height:1px;background:linear-gradient(90deg,transparent,var(--rose-line))}
+.ornament:after{transform:scaleX(-1)}
+.ornament svg{width:18px;height:18px;flex:none}
+.section{padding:56px 0}
+.section-head{text-align:center;margin-bottom:28px}
+.section-head h2{font-size:clamp(30px,5vw,42px);margin-top:10px}
+.ph{text-decoration:underline dotted rgba(233,223,232,.55);text-underline-offset:4px;font-style:italic;opacity:.85}
+
+/* ===== Hero ===== */
+.hero{padding:28px 0 24px;text-align:center}
+.hero-grid{display:grid;gap:32px;align-items:center}
+.hero h1{font-size:clamp(52px,12vw,96px);line-height:1;letter-spacing:-.045em;margin-top:14px;
+  background:linear-gradient(180deg,#fff 0%,var(--champagne) 55%,#c9a9c4 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero .sub{font:italic 20px/1.5 var(--serif);color:var(--muted);margin:0}
+.hero-media{position:relative;margin:0 auto;width:min(100%,380px);aspect-ratio:4/5;border-radius:200px 200px var(--radius) var(--radius);overflow:hidden;
+  border:1px solid var(--line-strong);background:linear-gradient(160deg,var(--violet),var(--plum) 55%,var(--night));box-shadow:0 30px 80px rgba(0,0,0,.5),0 0 0 8px rgba(48,28,64,.45)}
+.hero-media img{width:100%;height:100%;object-fit:cover;object-position:52% 30%}
+.hero-media .mono{position:absolute;inset:0;display:grid;place-items:center;color:rgba(233,223,232,.5)}
+.hero-media .mono svg{width:38%;height:auto}
+
+/* ===== Cards ===== */
+.cards{display:grid;gap:28px 20px;grid-template-columns:1fr;list-style:none;padding:0;margin:0}
+.card{position:relative;display:flex;flex-direction:column;border-radius:var(--radius);padding:1px;
+  background:linear-gradient(160deg,var(--line-strong),rgba(128,30,57,.45) 45%,var(--line) 100%);
+  transition:transform .35s cubic-bezier(.2,.7,.2,1),box-shadow .35s}
+.card-inner{flex:1;display:flex;flex-direction:column;border-radius:calc(var(--radius) - 1px);overflow:hidden;
+  background:linear-gradient(170deg,rgba(48,28,64,.96),rgba(19,15,21,.97) 70%)}
+.card:hover{transform:translateY(-6px);box-shadow:0 24px 60px rgba(0,0,0,.45),0 0 40px rgba(128,30,57,.25)}
+.card-img{aspect-ratio:4/3;overflow:hidden;background:var(--plum)}
+.card-img img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.card:hover .card-img img{transform:scale(1.04)}
+.card-body{flex:1;display:flex;flex-direction:column;padding:26px 24px 24px}
+.card-top{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:16px}
+.status{display:inline-flex;align-items:center;gap:7px;font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.status:before{content:"";width:7px;height:7px;border-radius:50%;background:currentColor}
+.status.available{color:#d6c7f0}.status.limited{color:#f0b9c9}.status.coming-soon{color:var(--muted)}.status.sold-out{color:#a99aa8}
+.badge{position:absolute;top:-12px;left:50%;transform:translateX(-50%);z-index:1;white-space:nowrap;max-width:90%;overflow:hidden;text-overflow:ellipsis;
+  font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;padding:5px 12px;border-radius:999px;background:var(--rose);color:var(--champagne);box-shadow:0 0 0 1px var(--gold)}
+.badge .ph{text-transform:none;letter-spacing:.02em}
+.card.featured{background:linear-gradient(160deg,var(--gold),var(--rose) 50%,var(--violet))}
+.card.featured .card-inner{background:linear-gradient(170deg,rgba(72,30,62,.97),rgba(19,15,21,.97) 70%)}
+.pill{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;padding:5px 12px;border-radius:999px;background:rgba(128,30,57,.45);border:1px solid var(--rose-line);color:var(--champagne)}
+.crumbs{font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);padding-top:22px}
+.crumbs ol{list-style:none;display:flex;flex-wrap:wrap;gap:8px;margin:0;padding:0}
+.crumbs li+li:before{content:"›";margin-right:8px;color:var(--gold)}
+.crumbs a{text-decoration:none;display:inline-flex;min-height:32px;align-items:center}.crumbs a:hover{color:var(--champagne)}
+.crumbs [aria-current]{color:var(--champagne);display:inline-flex;min-height:32px;align-items:center}
+.card h3{font-size:26px;line-height:1.2}
+.price{font:400 44px/1 var(--serif);letter-spacing:-.03em;margin:14px 0 4px;color:#fff}
+.price sup{font-size:.45em;vertical-align:.95em;margin-right:2px;color:var(--gold)}
+.card p.desc{color:var(--muted);margin:10px 0 18px}
+.includes{list-style:none;padding:18px 0 0;margin:0 0 24px;border-top:1px solid var(--line);display:grid;gap:10px}
+.includes li{display:flex;gap:10px;align-items:flex-start;font-size:15px}
+.includes svg{flex:none;width:14px;height:14px;margin-top:6px;color:var(--gold)}
+.btn{margin-top:auto;display:flex;align-items:center;justify-content:center;gap:8px;min-height:52px;padding:12px 20px;border-radius:999px;
+  font:600 15px/1.2 var(--sans);letter-spacing:.04em;text-decoration:none;text-align:center;color:var(--champagne);
+  background:linear-gradient(120deg,var(--rose),#5e1530);border:1px solid var(--rose-line);transition:filter .2s,box-shadow .2s,transform .2s}
+.btn:hover{filter:brightness(1.15);box-shadow:0 8px 24px rgba(128,30,57,.45)}
+.btn:active{transform:scale(.98)}
+.btn[aria-disabled="true"]{background:rgba(233,223,232,.05);border-color:var(--line-strong);color:var(--muted);cursor:not-allowed;box-shadow:none;filter:none}
+
+/* ===== FAQ & policies ===== */
+.faq{max-width:760px;margin:0 auto;display:grid;gap:12px}
+details{border:1px solid var(--line);border-radius:16px;background:rgba(48,28,64,.35);transition:border-color .25s,background .25s}
+details[open]{border-color:var(--rose-line);background:rgba(48,28,64,.6)}
+summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:56px;padding:14px 20px;font:400 19px/1.35 var(--serif)}
+summary::-webkit-details-marker{display:none}
+summary .pm{flex:none;width:28px;height:28px;border-radius:50%;border:1px solid var(--line-strong);display:grid;place-items:center;transition:transform .3s}
+summary .pm:before{content:"+";font:300 20px/1 var(--sans);color:var(--champagne)}
+details[open] summary .pm{transform:rotate(45deg);border-color:var(--rose-line)}
+details .answer{padding:0 20px 18px;color:var(--muted)}
+details .answer p{margin:0 0 10px}
+.policies{display:grid;gap:16px;grid-template-columns:1fr}
+.policy{border:1px solid var(--line);border-radius:var(--radius);padding:24px;background:linear-gradient(170deg,rgba(48,28,64,.5),rgba(19,15,21,.6));scroll-margin-top:80px}
+.policy h3{font-size:23px;margin-bottom:10px;display:flex;align-items:center;gap:10px}
+.policy h3:before{content:"";width:18px;height:1px;background:var(--gold)}
+.policy p{color:var(--muted);margin:0 0 10px}
+.contact{max-width:640px;margin:0 auto;text-align:center;border-radius:var(--radius);padding:36px 24px;border:1px solid var(--rose-line);
+  background:radial-gradient(ellipse at 50% 0%,rgba(128,30,57,.35),transparent 70%),rgba(48,28,64,.45)}
+.contact p{color:var(--muted);margin:10px 0 20px}
+.contact ul{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.contact li{display:flex;flex-direction:column;gap:2px;align-items:center}
+.contact .label{font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted)}
+.contact a{min-height:44px;display:inline-flex;align-items:center;text-underline-offset:4px}
+
+/* ===== Footer ===== */
+.site-footer{border-top:1px solid var(--line);margin-top:24px;padding:28px 0 40px;font-size:13px;color:var(--muted)}
+.site-footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
+.site-footer a{text-underline-offset:3px}
+
+/* ===== Reveal animation ===== */
+.js .reveal{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.7,.2,1)}
+.js .reveal.in{opacity:1;transform:none}
+
+/* ===== Larger screens ===== */
+@media(min-width:640px){
+  .cards{grid-template-columns:repeat(2,1fr)}
+  .policies{grid-template-columns:repeat(2,1fr)}
+}
+@media(min-width:900px){
+  .hero{padding:44px 0 40px;text-align:left}
+  .hero-grid{grid-template-columns:1.1fr .9fr;gap:56px}
+  .hero .ornament{margin-left:0}
+  .section{padding:72px 0}
+}
+@media(min-width:1080px){
+  .cards{grid-template-columns:repeat(4,1fr)}
+}
+@media(max-width:420px){
+  .site-nav a{padding:0 11px;font-size:13px}
+  .brand{font-size:19px}
+  .card-body{padding:22px 20px 20px}
+}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*:before,*:after{transition:none!important;animation:none!important}
+  .js .reveal{opacity:1;transform:none}
+}
+</style>
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="/" aria-label="Stella Rose home">
+      <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M12 21c-4.5-2.2-7-5.6-7-9.2C5 8.6 7.6 6 12 6s7 2.6 7 5.8c0 3.6-2.5 7-7 9.2Z"/><path d="M12 6c-1.6 2-1.6 4.6 0 6.6 1.6-2 1.6-4.6 0-6.6Z"/><path d="M8.6 10.2c1.2 1.9 3.4 2.6 3.4 2.6s2.2-.7 3.4-2.6"/><path d="M9 4.5 12 6l3-1.5"/></svg>
+      Stella Rose
+    </a>
+    <nav class="site-nav" aria-label="Main">
+      <a href="/">Home</a>
+      <a href="/collections/" aria-current="page">Collections</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <nav class="crumbs wrap" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><span aria-current="page">Collections</span></li></ol></nav>
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div class="reveal">
+        <p class="pill" id="hero-eyebrow">The Stella Rose Collection</p>
+        <h1 id="hero-title">Collections</h1>
+        <div class="ornament" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 3c2.5 2.3 2.5 5.7 0 8-2.5-2.3-2.5-5.7 0-8Zm0 18c-2.5-2.3-2.5-5.7 0-8 2.5 2.3 2.5 5.7 0 8ZM3 12c2.3-2.5 5.7-2.5 8 0-2.3 2.5-5.7 2.5-8 0Zm18 0c-2.3 2.5-5.7 2.5-8 0 2.3-2.5 5.7-2.5 8 0Z"/></svg></div>
+        <p class="sub" id="hero-sub">Explore the Stella Rose collection.</p>
+      </div>
+      <div class="hero-media reveal" id="hero-media">
+        <div class="mono" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width=".8"><path d="M12 21c-4.5-2.2-7-5.6-7-9.2C5 8.6 7.6 6 12 6s7 2.6 7 5.8c0 3.6-2.5 7-7 9.2Z"/><path d="M12 6c-1.6 2-1.6 4.6 0 6.6 1.6-2 1.6-4.6 0-6.6Z"/><path d="M8.6 10.2c1.2 1.9 3.4 2.6 3.4 2.6s2.2-.7 3.4-2.6"/><path d="M9 4.5 12 6l3-1.5"/></svg></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" aria-label="Collections" style="padding-top:24px">
+    <div class="wrap">
+      <ul class="cards" id="cards"></ul>
+      <noscript><p style="text-align:center">Please turn on JavaScript to view the collections.</p></noscript>
+    </div>
+  </section>
+
+  <section class="section" id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <p class="eyebrow">Questions</p>
+        <h2 id="faq-title">Frequently asked</h2>
+      </div>
+      <div class="faq" id="faq-list"></div>
+    </div>
+  </section>
+
+  <section class="section" id="policies" aria-labelledby="policies-title">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <p class="eyebrow">The details</p>
+        <h2 id="policies-title">Policies</h2>
+      </div>
+      <div class="policies" id="policy-list"></div>
+    </div>
+  </section>
+
+  <section class="section" id="contact" aria-labelledby="contact-title">
+    <div class="wrap">
+      <div class="contact reveal" id="contact-box">
+        <p class="eyebrow">Say hello</p>
+        <h2 id="contact-title" style="font-size:clamp(30px,5vw,40px);margin-top:10px">Contact</h2>
+        <p id="contact-intro"></p>
+        <ul id="contact-list"></ul>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <span>© <span id="year">2026</span> Stella Rose</span>
+    <a href="/">OfficialStellaRose.com</a>
+  </div>
+</footer>
+
+<!-- All page content comes from this file. Edit it, not this page. -->
+<script src="collections-data.js"></script>
+<script>
+(function () {
+  var data = window.STELLA_COLLECTIONS || {};
+  var ICON_ROSE = '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3c2.5 2.3 2.5 5.7 0 8-2.5-2.3-2.5-5.7 0-8Zm0 18c-2.5-2.3-2.5-5.7 0-8 2.5 2.3 2.5 5.7 0 8ZM3 12c2.3-2.5 5.7-2.5 8 0-2.3 2.5-5.7 2.5-8 0Zm18 0c-2.3 2.5-5.7 2.5-8 0 2.3-2.5 5.7-2.5 8 0Z"/></svg>';
+  var STATUS = { 'available': 'Available', 'limited': 'Limited', 'coming-soon': 'Coming soon', 'sold-out': 'Sold out' };
+  var placeholders = [];
+
+  function esc(s) {
+    return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) {
+      return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
+    });
+  }
+  // Text that starts with "[PLACEHOLDER" gets a dotted underline so unfinished copy is easy to spot.
+  function txt(s) {
+    s = String(s == null ? '' : s);
+    if (/^\s*\[PLACEHOLDER/i.test(s)) { placeholders.push(s); return '<span class="ph">' + esc(s) + '</span>'; }
+    return esc(s);
+  }
+  function safeUrl(u) {
+    u = String(u || '').trim();
+    return /^(https?:|mailto:|tel:|\/|#)/i.test(u) ? u : '';
+  }
+  function isExternal(u) { return /^https?:/i.test(u) && u.indexOf(location.host) === -1; }
+  function price(p) {
+    var n = Number(p);
+    if (!isFinite(n)) return txt(p);
+    return '<sup>$</sup>' + (n % 1 ? n.toFixed(2) : n);
+  }
+  function img(image, cls, eager) {
+    if (!image || !image.src) return '';
+    return '<div class="' + cls + '"><img src="' + esc(image.src) + '" alt="' + esc(image.alt || '') + '" width="1200" height="900" decoding="async"' + (eager ? '' : ' loading="lazy"') + '></div>';
+  }
+
+  // Hero
+  var hero = data.hero || {};
+  if (hero.eyebrow) document.getElementById('hero-eyebrow').innerHTML = txt(hero.eyebrow);
+  if (hero.heading) document.getElementById('hero-title').innerHTML = txt(hero.heading);
+  if (hero.subheading) document.getElementById('hero-sub').innerHTML = txt(hero.subheading);
+  if (hero.image && hero.image.src) {
+    document.getElementById('hero-media').innerHTML = '<img src="' + esc(hero.image.src) + '" alt="' + esc(hero.image.alt || '') + '" width="1229" height="860" fetchpriority="high">';
+  }
+
+  // Collection cards
+  document.getElementById('cards').innerHTML = (data.collections || []).map(function (c, i) {
+    var status = STATUS[c.availability] ? c.availability : 'available';
+    var label = c.availabilityLabel || STATUS[status];
+    var url = safeUrl(c.buttonUrl);
+    var disabled = !url || status === 'sold-out';
+    var btnText = c.buttonText || 'Learn more';
+    var btn = disabled
+      ? '<a class="btn" role="link" aria-disabled="true">' + txt(btnText) + '</a>'
+      : '<a class="btn" href="' + esc(url) + '"' + (isExternal(url) ? ' target="_blank" rel="noopener noreferrer"' : '') + '>' + txt(btnText) + '</a>';
+    var includes = (c.includes || []).map(function (item) { return '<li>' + ICON_ROSE + '<span>' + txt(item) + '</span></li>'; }).join('');
+    return '<li class="card reveal' + (c.featured ? ' featured' : '') + '" style="transition-delay:' + (i * 80) + 'ms">' + (c.badge ? '<span class="badge">' + txt(c.badge) + '</span>' : '') + '<article class="card-inner" aria-labelledby="c' + i + '">' +
+      img(c.image, 'card-img') +
+      '<div class="card-body">' +
+        '<div class="card-top"><span class="status ' + status + '">' + esc(label) + '</span></div>' +
+        '<h3 id="c' + i + '">' + txt(c.name) + '</h3>' +
+        '<p class="price" aria-label="Price: $' + esc(c.price) + '">' + price(c.price) + '</p>' +
+        '<p class="desc">' + txt(c.description) + '</p>' +
+        (includes ? '<ul class="includes" aria-label="Included">' + includes + '</ul>' : '') +
+        btn +
+      '</div></article></li>';
+  }).join('');
+
+  // FAQ
+  document.getElementById('faq-list').innerHTML = (data.faq || []).map(function (f) {
+    return '<details class="reveal"><summary><span>' + txt(f.question) + '</span><span class="pm" aria-hidden="true"></span></summary>' +
+      '<div class="answer"><p>' + txt(f.answer) + '</p></div></details>';
+  }).join('');
+
+  // Policies
+  document.getElementById('policy-list').innerHTML = (data.policies || []).map(function (p) {
+    return '<article class="policy reveal" id="' + esc(p.id || '') + '"><h3>' + txt(p.title) + '</h3>' +
+      (p.paragraphs || []).map(function (para) { return '<p>' + txt(para) + '</p>'; }).join('') + '</article>';
+  }).join('');
+
+  // Contact
+  var contact = data.contact || {};
+  if (contact.title) document.getElementById('contact-title').innerHTML = txt(contact.title);
+  document.getElementById('contact-intro').innerHTML = txt(contact.intro);
+  document.getElementById('contact-list').innerHTML = (contact.items || []).map(function (it) {
+    var v = String(it.value || '').trim(), val;
+    if (!v) val = txt('[PLACEHOLDER: Add contact details]');
+    else if (it.type === 'email') val = '<a href="mailto:' + esc(v) + '">' + esc(v) + '</a>';
+    else if (it.type === 'link' && safeUrl(v)) val = '<a href="' + esc(safeUrl(v)) + '"' + (isExternal(v) ? ' target="_blank" rel="noopener noreferrer"' : '') + '>' + esc(v.replace(/^https?:\/\//, '')) + '</a>';
+    else val = '<span>' + esc(v) + '</span>';
+    return '<li><span class="label">' + txt(it.label) + '</span>' + val + '</li>';
+  }).join('');
+
+  document.getElementById('year').textContent = new Date().getFullYear();
+
+  // Gentle fade-in as sections scroll into view
+  var items = document.querySelectorAll('.reveal');
+  if ('IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+    }, { rootMargin: '0px 0px -8% 0px' });
+    items.forEach(function (el) { io.observe(el); });
+    // Safety net: never leave content hidden if the observer is slow to fire.
+    setTimeout(function () { items.forEach(function (el) { el.classList.add('in'); }); }, 2500);
+  } else {
+    items.forEach(function (el) { el.classList.add('in'); });
+  }
+
+  if (placeholders.length && window.console) {
+    console.info('Collections page: ' + placeholders.length + ' placeholder(s) left to fill in collections/collections-data.js');
+  }
+})();
+</script>
+</body>
+</html>
