@@ -26,6 +26,12 @@
  *    "coming-soon"   shows "Coming soon"
  *    "sold-out"      shows "Sold out" and disables the button
  *  You can override the wording with "availabilityLabel".
+ *
+ *  Card color ("theme"), use exactly one of these words:
+ *    "purple"      deep purple
+ *    "crimson"     dark crimson
+ *    "cranberry"   bright cranberry (the standout card)
+ *    "gold"        champagne gold (the Inner Circle)
  * ============================================================
  */
 
@@ -54,6 +60,7 @@ window.STELLA_COLLECTIONS = {
         "[PLACEHOLDER: Included item]"
       ],
       image: { src: "", alt: "" },
+      theme: "purple",
       availability: "coming-soon",
       availabilityLabel: "",
       featured: false,      // true = highlighted border, like a "most popular" pick
@@ -70,6 +77,7 @@ window.STELLA_COLLECTIONS = {
         "[PLACEHOLDER: Included item]"
       ],
       image: { src: "", alt: "" },
+      theme: "crimson",
       availability: "coming-soon",
       availabilityLabel: "",
       featured: false,
@@ -86,6 +94,7 @@ window.STELLA_COLLECTIONS = {
         "[PLACEHOLDER: Included item]"
       ],
       image: { src: "", alt: "" },
+      theme: "cranberry",
       availability: "coming-soon",
       availabilityLabel: "",
       featured: true,
@@ -94,7 +103,7 @@ window.STELLA_COLLECTIONS = {
       buttonUrl: ""
     },
     {
-      name: "[PLACEHOLDER: Collection name]",
+      name: "Inner Circle",
       price: 150,
       description: "[PLACEHOLDER: Short description of this collection.]",
       includes: [
@@ -102,6 +111,7 @@ window.STELLA_COLLECTIONS = {
         "[PLACEHOLDER: Included item]"
       ],
       image: { src: "", alt: "" },
+      theme: "gold",
       availability: "coming-soon",
       availabilityLabel: "",
       featured: false,
